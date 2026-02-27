@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BagCraft - Premium Bags for Every Style</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <i class="fas fa-shopping-bag"></i> BagCraft
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Elevate Your Style</h1>
+            <p>Discover premium quality bags crafted for the modern lifestyle. Durable, stylish, and uniquely yours.</p>
+            <a href="#products" class="btn btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Crafting Quality Since 2020</h3>
+                    <p>At BagCraft, we believe that a great bag is more than just an accessory – it's a companion for life's adventures. Our journey began with a simple mission: to create bags that combine exceptional craftsmanship with contemporary design.</p>
+                    <p>Each BagCraft piece is meticulously designed using premium materials, ensuring durability that lasts for years. Our team of skilled artisans brings together traditional techniques and modern innovation to deliver bags that stand the test of time.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Premium Quality Materials</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Handcrafted Excellence</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Eco-Friendly Production</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-bag-shopping"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <p class="section-subtitle">Explore our curated collection of premium bags</p>
+            
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="backpacks">Backpacks</button>
+                <button class="filter-btn" data-filter="totes">Tote Bags</button>
+                <button class="filter-btn" data-filter="crossbody">Crossbody</button>
+                <button class="filter-btn" data-filter="wallets">Wallets</button>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card" data-category="backpacks">
+                    <div class="product-image">
+                        <i class="fas fa-backpack"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Urban Explorer Backpack</h3>
+                        <p class="product-desc">Perfect for daily commute and travel</p>
+                        <p class="product-price">$89.99</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="totes">
+                    <div class="product-image">
+                        <i class="fas fa-bag-shopping"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Tote Bag</h3>
+                        <p class="product-desc">Elegant and spacious for everyday use</p>
+                        <p class="product-price">$65.00</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="crossbody">
+                    <div class="product-image">
+                        <i class="fas fa-messenger-bag"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>City Crossbody</h3>
+                        <p class="product-desc">Compact and secure for city adventures</p>
+                        <p class="product-price">$55.00</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="backpacks">
+                    <div class="product-image">
+                        <i class="fas fa-suitcase-rolling"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Travel Master Pack</h3>
+                        <p class="product-desc">Large capacity for weekend getaways</p>
+                        <p class="product-price">$129.99</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="wallets">
+                    <div class="product-image">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Slim Wallet</h3>
+                        <p class="product-desc">Minimalist design with maximum function</p>
+                        <p class="product-price">$35.00</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="totes">
+                    <div class="product-image">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Designer Handbag</h3>
+                        <p class="product-desc">Luxury meets functionality</p>
+                        <p class="product-price">$149.99</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">We'd love to hear from you</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Fashion Street<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@bagcraft.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Fri: 9AM - 6PM<br>Sat-Sun: 10AM - 4PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone">
+                        <label for="phone">Your Phone</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="subject" required>
+                            <option value="">Select Subject</option>
+                            <option value="order">Order Inquiry</option>
+                            <option value="product">Product Question</option>
+                            <option value="custom">Custom Order</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fas fa-shopping-bag"></i> BagCraft
+                    </a>
+                    <p>Premium bags for every lifestyle. Crafted with care since 2020.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BagCraft. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
